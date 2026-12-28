@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paula Pádua | Técnica de Qualidade (QA)</title>
+  <meta name="description" content="Portfólio de Paula Pádua: qualidade de software (QA), testes de inteligência artificial e desenvolvimento front-end.">
+  <meta name="theme-color" content="#0d1b22">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612+Mono&family=Maven+Pro:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-secao="sobre">
+  <div class="pagina">
+    <aside class="perfil">
+      <img class="perfil-foto" src="assets/img/perfil.png" width="316" height="323" alt="Foto de perfil">
+      <h1>Paula Pádua</h1>
+      <p class="perfil-cargo" data-i18n="cargo">Técnica de Qualidade (QA)</p>
+
+      <ul class="redes">
+        <li><a data-link="linkedin" href="#">
+          <span class="rede-caixa"><img src="assets/icons/linkedin.svg" width="29" height="29" alt=""></span>Linkedin</a></li>
+        <li><a data-link="github" href="#">
+          <!-- A borda já faz parte deste ícone exportado do Figma -->
+          <img class="github-ciano" src="assets/icons/github-ciano.svg" width="84" height="56" alt="">
+          <img class="github-verde" src="assets/icons/github-verde.svg" width="84" height="56" alt="">GitHub</a></li>
+        <li><a data-link="instagram" href="#">
+          <span class="rede-caixa"><img src="assets/icons/instagram.svg" width="28" height="28" alt=""></span>Instagram</a></li>
+      </ul>
+
+      <a class="botao" data-link="curriculo" href="#" download>
+        <span data-i18n="baixar">Baixar currículo</span>
+        <img src="assets/icons/download.svg" width="22" height="22" alt="">
+      </a>
+    </aside>
+
+    <main>
+      <header class="topo">
+        <nav id="menu" aria-label="Principal">
+          <a href="#sobre" data-i18n="navSobre">Sobre mim</a>
+          <a href="#especialidades" data-i18n="navEspecialidades">Especialidades</a>
+          <a href="#curriculo" data-i18n="navCurriculo">Currículo</a>
+          <a href="#contato" data-i18n="navContato">Fale comigo</a>
+        </nav>
+        <div class="ajustes">
+          <button id="abrir-ajustes" type="button" aria-expanded="false" aria-controls="opcoes" aria-label="Configurações" data-i18n-label="ajustes">
+            <img src="assets/icons/engrenagem.svg" width="43" height="44" alt="">
+          </button>
+          <div id="opcoes">
+            <button id="idioma" type="button" aria-label="Mudar para inglês" data-i18n-label="mudarIdioma">En</button>
+            <button id="tema" type="button" aria-label="Alternar tema claro" data-i18n-label="tema">
+              <img src="assets/icons/tema.svg" width="37" height="37" alt="">
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <section id="sobre" tabindex="-1">
+        <h2 class="ola digitando">Hello world,</h2>
+        <p class="bio" data-i18n="bio">Trabalho com qualidade de software e testes de Inteligência Artificial. Valido regras de negócio, agentes conversacionais e APIs, e uso minha base em front-end com React para cuidar da experiência do usuário.</p>
+        <h3 class="titulo-habilidades">
+          <img src="assets/icons/conhecimento.svg" width="30" height="35" alt="">
+          <span data-i18n="habilidades">Conhecimentos/Habilidades</span>
+        </h3>
+        <ul class="etiquetas ferramentas">
+          <li data-i18n="funcionais">Testes funcionais</li><li data-i18n="testesIa">Testes de IA</li><li data-i18n="apis">APIs REST</li><li>Postman</li><li>Azure DevOps</li><li>Git</li><li>Scrum</li>
+        </ul>
+        <ul class="habilidades">
+          <li><img src="assets/icons/html.svg" width="80" height="80" alt="">HTML</li>
+          <li><img src="assets/icons/css.svg" width="80" height="80" alt="">CSS</li>
+          <li><img src="assets/icons/js.svg" width="80" height="80" alt="">JavaScript</li>
+          <li><img src="assets/icons/react.svg" width="80" height="80" alt="">React</li>
+        </ul>
+      </section>
+
+      <section id="especialidades" tabindex="-1" hidden>
+        <h2 class="so-leitor" data-i18n="navEspecialidades">Especialidades</h2>
+        <!-- Preenchida pela lista ESPECIALIDADES em script.js -->
+        <ul class="especialidades" id="lista-especialidades"></ul>
+        <!-- Só aparece quando a lista PROJETOS em script.js tiver itens -->
+        <div id="bloco-projetos" hidden>
+          <h2 class="titulo-projetos" data-i18n="projetos">Projetos</h2>
+          <ul class="projetos" id="lista-projetos"></ul>
+        </div>
+      </section>
+
+      <section id="curriculo" class="curriculo" tabindex="-1" hidden>
+        <div>
+          <h2 data-i18n="formacao">Formação Acadêmica</h2>
+          <!-- Preenchida pela lista FORMACAO em script.js -->
+          <ul class="experiencias" id="lista-formacao"></ul>
+        </div>
+        <div>
+          <h2 data-i18n="experiencia">Experiência Profissional</h2>
+          <!-- Preenchida pela lista EXPERIENCIAS em script.js -->
+          <ul class="experiencias" id="lista-experiencias"></ul>
+        </div>
+        <div>
+          <h2 data-i18n="competencias">Competências e Habilidades</h2>
+          <h3>Soft Skills</h3>
+          <ul class="etiquetas cheias">
+            <li data-i18n="agil">Gestão Ágil</li>
+            <li data-i18n="comunicacao">Comunicação</li>
+            <li data-i18n="proatividade">Proatividade</li>
+          </ul>
+          <h3 class="branco">Hard Skills</h3>
+          <ul class="etiquetas compactas">
+            <li data-i18n="funcionais">Testes funcionais</li>
+            <li data-i18n="exploratorios">Testes exploratórios</li>
+            <li data-i18n="regressivos">Testes regressivos</li>
+            <li data-i18n="testesIa">Testes de IA</li>
+            <li data-i18n="apis">APIs REST</li>
+            <li>Postman</li><li>Azure DevOps</li><li>Git</li><li>Scrum</li>
+            <li>React</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contato" tabindex="-1" hidden>
+        <h2 data-i18n="envie">Envie-me um e-mail</h2>
+        <form id="form-contato">
+          <div class="campo campo-nome">
+            <input id="nome" name="nome" autocomplete="name" required placeholder="Digite seu nome..." data-i18n-placeholder="phNome">
+            <label for="nome" data-i18n="nome">Nome</label>
+          </div>
+          <div class="campo campo-titulo">
+            <input id="titulo" name="titulo" required placeholder="Digite o título..." data-i18n-placeholder="phTitulo">
+            <label for="titulo" data-i18n="titulo">Título</label>
+          </div>
+          <div class="campo campo-email">
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="Digite seu e-mail..." data-i18n-placeholder="phEmail">
+            <label for="email">E-mail</label>
+          </div>
+          <div class="campo-mensagem">
+            <label for="mensagem" data-i18n="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+          </div>
+          <button class="botao botao-enviar" data-i18n="enviar">Enviar</button>
+        </form>
+      </section>
+    </main>
+  </div>
+  <p id="aviso" role="status"></p>
+  <script src="script.js"></script>
+</body>
+</html>
